@@ -439,7 +439,7 @@ export class MediaPopup {
                 y_align: Clutter.ActorAlign.CENTER,
                 reactive: true,
                 can_focus: true,
-                button_mask: St.ButtonMask.ONE | St.ButtonMask.TWO
+                button_mask: (St.ButtonMask.PRIMARY ?? St.ButtonMask.ONE) | (St.ButtonMask.MIDDLE ?? St.ButtonMask.TWO)
             });
             btn.connect('clicked', cb);
             return { btn, icon };
